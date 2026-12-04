@@ -24,7 +24,7 @@ A simple and responsive Loan EMI Calculator built using React.js and JavaScript.
 
 1. Clone the repository:
 
-   git clone YOUR_GITHUB_REPOSITORY_URL
+   git clone https://github.com/ShantyShaji/loan-emi-calculator.git
 
 2. Navigate to the project:
 
